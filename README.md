@@ -23,7 +23,9 @@ SME revenue, obligations, collateral, credit limits and draw amounts are competi
 - Frontend `frontend/`: React and TypeScript with `@zama-fhe/sdk` and `@zama-fhe/react-sdk` bscTestnet preset. Connect wallet, mint and wrap test tokens in one step, apply with encrypted inputs, reveal your own position with a short-lived permit, draw, repay, fund the pool, grant an auditor, explorer links per transaction.
 - Deployed 21 Dec 2026 on BNB Smart Chain testnet: [`0xeC4C10f20124F60B1CD39E889659c2b885e2590f`](https://testnet.bscscan.com/address/0xeC4C10f20124F60B1CD39E889659c2b885e2590f), source verified on [Sourcify](https://sourcify.dev/server/repo-ui/97/0xeC4C10f20124F60B1CD39E889659c2b885e2590f). The frontend defaults to this address.
 - Confidentiality design, access matrix and threat model: `docs/CONFIDENTIALITY.md`.
-- Next milestones: hosted demo, demo video and X thread.
+- Live demo: https://veilcredit-demo-570.netlify.app (BNB Smart Chain testnet, chain ID 97).
+- End to end verified on BSC testnet on 22 Dec 2026: pool funded, encrypted application approved with a decrypted limit of 21,000, draw of 1,000, repay of 500, outstanding 500, auditor grant recorded. Transaction hashes are listed in `docs/SUBMISSION.md`.
+- Next milestones: 3 minute demo video, X thread, HackQuest submission before the internal target of 14 Jan 2027.
 
 ## Develop
 
