@@ -8,7 +8,7 @@ Internal submit target: 14 Jan 2027 23:59 WIB. Official deadline: 15 Jan 2027
 
 - Codebase: https://github.com/mohrizwan570/VeilCredit
 - App website: https://veilcredit-demo-570.netlify.app
-- X post introducing the product: pending thread draft ready with video, demo and codebase links, publish attempt 25 Dec 2026 hit the X daily tweet limit, retry next day, tag @zama and @BNBCHAIN, use #ZamaDeveloperProgram.
+- X post introducing the product: https://x.com/adami_fauzan/status/2136707430260277431 #ZamaDeveloperProgram.
 - Video pitch, 3 minutes: https://youtu.be/v0ObTZYjW-A.
 
 ## Contract
@@ -50,6 +50,6 @@ financial figures, limit, draw and outstanding balance stay encrypted.
 
 1. Record the 3 minute video: problem, encrypted apply, reveal own limit,
    draw and repay, explorer without plaintext amounts, auditor disclosure: done 25 Dec 2026 video published.
-2. Publish the X thread linking demo, codebase and video: publish thread retry after limit resets.
+2. Publish the X thread linking demo, codebase and video: done https://x.com/adami_fauzan/status/2136707430260277431.
 3. Submit on HackQuest with the four required links, verify status.
 4. Monitor judging, finalists, winners, reward and distribution.
